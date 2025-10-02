@@ -1,0 +1,310 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1754692008682825, "dur":19866, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754692008702701, "dur":132, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754692008702898, "dur":344, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754692008703443, "dur":127, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/DragonHeart_Data/level4" }}
+,{ "pid":12345, "tid":0, "ts":1754692008703747, "dur":71, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/DragonHeart_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":0, "ts":1754692008704096, "dur":71, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets4.assets" }}
+,{ "pid":12345, "tid":0, "ts":1754692008704859, "dur":74, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1754692008703262, "dur":5408, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754692008708671, "dur":209436, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754692008918108, "dur":307, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1754692008918577, "dur":2010, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1754692008704774, "dur":3999, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754692008708774, "dur":3157, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754692008711958, "dur":55, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":1, "ts":1754692008711938, "dur":76, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":1, "ts":1754692008718908, "dur":7887, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":1, "ts":1754692008726908, "dur":2679, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008729683, "dur":1277, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008731060, "dur":3345, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008734504, "dur":1667, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008736264, "dur":1495, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008737825, "dur":1546, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.Collections.LowLevel.ILSupport.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008739449, "dur":7896, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.2D.Common.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008747494, "dur":2469, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008750025, "dur":2721, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.2D.IK.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008752807, "dur":2968, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008758721, "dur":79, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754692008755845, "dur":2970, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008758879, "dur":3296, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008762246, "dur":2198, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008764516, "dur":3808, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008768399, "dur":3169, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008771650, "dur":8916, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1754692008787878, "dur":365, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1754692008780648, "dur":7612, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":1, "ts":1754692008788637, "dur":7286, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":1, "ts":1754692008796045, "dur":122071, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754692008704389, "dur":4341, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754692008708732, "dur":1098, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754692008709830, "dur":2129, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754692008711973, "dur":63, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\machine.config" }}
+,{ "pid":12345, "tid":2, "ts":1754692008711960, "dur":77, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":2, "ts":1754692008758009, "dur":4382, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":2, "ts":1754692008766980, "dur":190, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1754692008763390, "dur":3810, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754692008767329, "dur":3320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754692008770766, "dur":5228, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1754692008776176, "dur":3796, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets2.assets.resS" }}
+,{ "pid":12345, "tid":2, "ts":1754692008780028, "dur":5706, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":2, "ts":1754692008785791, "dur":9800, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/level2" }}
+,{ "pid":12345, "tid":2, "ts":1754692008795731, "dur":122388, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754692008704523, "dur":4215, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754692008708741, "dur":1094, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754692008709835, "dur":2110, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754692008711959, "dur":60, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\4.5\\web.config" }}
+,{ "pid":12345, "tid":3, "ts":1754692008711946, "dur":74, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1754692008726198, "dur":5419, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1754692008731691, "dur":2219, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008733988, "dur":1665, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008735769, "dur":1751, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008737585, "dur":1304, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.Burst.Unsafe.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008738949, "dur":7450, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008746460, "dur":355, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754692008746828, "dur":1481, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.2D.Tilemap.Extras.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008748391, "dur":2634, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.2D.SpriteShape.Runtime.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008751089, "dur":3498, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008754688, "dur":3380, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008758137, "dur":5236, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008767064, "dur":935, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754692008763451, "dur":4561, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008768116, "dur":2559, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008774037, "dur":83, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1754692008770762, "dur":3394, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1754692008774221, "dur":2014, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets4.assets" }}
+,{ "pid":12345, "tid":3, "ts":1754692008776304, "dur":3385, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":3, "ts":1754692008779771, "dur":19114, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1754692008798925, "dur":119186, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754692008704763, "dur":4003, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754692008708767, "dur":3162, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754692008711949, "dur":59, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754692008736034, "dur":1217, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/app.info" }}
+,{ "pid":12345, "tid":4, "ts":1754692008737290, "dur":1166, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008738521, "dur":1320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipelines.Universal.Shaders.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008739926, "dur":8633, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipelines.Universal.2D.Internal.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008748637, "dur":2331, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.Collections.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008751077, "dur":2093, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008753245, "dur":2471, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008755781, "dur":2670, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008758524, "dur":5690, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008764444, "dur":72, "ph":"X", "name": "CheckPristineOutputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008764552, "dur":3158, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008767778, "dur":231, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754692008768011, "dur":2954, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008775058, "dur":50, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754692008771034, "dur":4099, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1754692008775451, "dur":61, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1754692008775515, "dur":7165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets3.assets" }}
+,{ "pid":12345, "tid":4, "ts":1754692008782746, "dur":6835, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/resources.assets.resS" }}
+,{ "pid":12345, "tid":4, "ts":1754692008789654, "dur":128455, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008703986, "dur":4696, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008708684, "dur":921, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008709606, "dur":2324, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008712192, "dur":118, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008712311, "dur":67, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.2D.IK.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008712379, "dur":376, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008712756, "dur":81, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Universal.Config.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008712838, "dur":252, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008713091, "dur":63, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008713155, "dur":228, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Collections.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008713384, "dur":102, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.2D.SpriteShape.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008713487, "dur":54, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.2D.PixelPerfect.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008713542, "dur":243, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008713786, "dur":59, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008713846, "dur":432, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Universal.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008714279, "dur":205, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Burst.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008714484, "dur":356, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008714841, "dur":79, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.2D.Animation.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008714921, "dur":63, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.2D.Tilemap.Extras.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008714985, "dur":183, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008715169, "dur":57, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Universal.2D.Internal.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008715226, "dur":53, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.InternalAPIEngineBridge.001.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008715280, "dur":69, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.2D.Common.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008715399, "dur":121, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008715520, "dur":424, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008715945, "dur":54, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.RenderPipelines.Universal.Shaders.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008715999, "dur":66, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Users\\elygl\\DragonHeart - Copy\\Library\\Bee\\PlayerScriptAssemblies\\Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008711937, "dur":4274, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"GenerateNativePluginsForAssemblies Library/Bee/artifacts/WinPlayerBuildProgram/AsyncPluginsFromLinker" }}
+,{ "pid":12345, "tid":5, "ts":1754692008716212, "dur":86, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008717247, "dur":1932, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Plugins/x86_64/lib_burst_generated.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008719182, "dur":52, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":5, "ts":1754692008719445, "dur":1841, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":5, "ts":1754692008721538, "dur":4113, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1754692008725833, "dur":3277, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008729188, "dur":1392, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008730666, "dur":2306, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008733023, "dur":1328, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008734418, "dur":2772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008737474, "dur":72, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008737549, "dur":1298, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008746450, "dur":319, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008738921, "dur":7869, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.Mathematics.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008750984, "dur":61, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008746885, "dur":4203, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.2D.Animation.Runtime.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008751203, "dur":2790, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008754066, "dur":2965, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008757109, "dur":5140, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008766074, "dur":59, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008762509, "dur":3635, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008766213, "dur":3491, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008774101, "dur":130, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008769793, "dur":4447, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1754692008782163, "dur":60, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008774309, "dur":7965, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets3.resource" }}
+,{ "pid":12345, "tid":5, "ts":1754692008782680, "dur":2102, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":5, "ts":1754692008784857, "dur":4721, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/level4" }}
+,{ "pid":12345, "tid":5, "ts":1754692008798560, "dur":84, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1754692008789665, "dur":9030, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":5, "ts":1754692008798768, "dur":119346, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754692008704210, "dur":4507, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754692008708719, "dur":1089, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754692008709808, "dur":2133, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1754692008711943, "dur":58, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":6, "ts":1754692008713107, "dur":2177, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":6, "ts":1754692008715565, "dur":1112, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":6, "ts":1754692008716777, "dur":1304, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":6, "ts":1754692008718380, "dur":1136, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":6, "ts":1754692008719585, "dur":54, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":6, "ts":1754692008719719, "dur":2151, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":6, "ts":1754692008722149, "dur":6057, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008728280, "dur":2705, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008731064, "dur":3086, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008734210, "dur":2363, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008736638, "dur":1427, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008738131, "dur":1482, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008739719, "dur":7802, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.InternalAPIEngineBridge.001.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008747586, "dur":2431, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008750062, "dur":3016, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008753169, "dur":2820, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008756068, "dur":3700, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008759840, "dur":3894, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008763836, "dur":3705, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008767638, "dur":2955, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008770685, "dur":3411, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1754692008774195, "dur":5487, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets4.resource" }}
+,{ "pid":12345, "tid":6, "ts":1754692008779773, "dur":6357, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":6, "ts":1754692008786197, "dur":3469, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/level1" }}
+,{ "pid":12345, "tid":6, "ts":1754692008789770, "dur":128334, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754692008704093, "dur":4618, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754692008708713, "dur":998, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754692008709712, "dur":2255, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754692008711967, "dur":63, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1754692008746750, "dur":120, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1754692008743546, "dur":3333, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1754692008746963, "dur":2431, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.Burst.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008749480, "dur":2550, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008752096, "dur":2556, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008754758, "dur":2762, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008757598, "dur":2760, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008760421, "dur":3744, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008764241, "dur":3021, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008767393, "dur":2487, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008769951, "dur":2975, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008773070, "dur":5706, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1754692008778844, "dur":8496, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets0.resource" }}
+,{ "pid":12345, "tid":7, "ts":1754692008787419, "dur":4916, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/level0" }}
+,{ "pid":12345, "tid":7, "ts":1754692008792405, "dur":125718, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754692008704674, "dur":4086, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754692008708762, "dur":1004, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754692008709766, "dur":2194, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754692008711962, "dur":70, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":8, "ts":1754692008743616, "dur":3239, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":8, "ts":1754692008746931, "dur":2941, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754692008749935, "dur":2857, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754692008752880, "dur":2722, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754692008755669, "dur":2370, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754692008758106, "dur":3966, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754692008766870, "dur":1506, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1754692008762152, "dur":6239, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754692008768535, "dur":8348, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1754692008776981, "dur":7178, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":8, "ts":1754692008784238, "dur":7557, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/resources.assets" }}
+,{ "pid":12345, "tid":8, "ts":1754692008791844, "dur":126283, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754692008704342, "dur":4381, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754692008708725, "dur":889, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754692008709614, "dur":2330, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":9, "ts":1754692008711945, "dur":62, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":9, "ts":1754692008713164, "dur":3328, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":9, "ts":1754692008716541, "dur":50, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":9, "ts":1754692008716660, "dur":1096, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":9, "ts":1754692008717807, "dur":59, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":9, "ts":1754692008717882, "dur":1775, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":9, "ts":1754692008719717, "dur":84, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\2.0\\machine.config" }}
+,{ "pid":12345, "tid":9, "ts":1754692008719715, "dur":87, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":9, "ts":1754692008719815, "dur":2645, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":9, "ts":1754692008722617, "dur":26264, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008748938, "dur":3088, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008752128, "dur":2392, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008754706, "dur":2639, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008757426, "dur":3212, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008760710, "dur":1594, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008762494, "dur":3343, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008765927, "dur":3351, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008769346, "dur":4372, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008773830, "dur":72074, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":9, "ts":1754692008845940, "dur":72168, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008704549, "dur":4197, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008708748, "dur":1061, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008709809, "dur":2126, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008711951, "dur":63, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"C:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f1\\Editor\\Data\\PlaybackEngines\\WindowsStandaloneSupport\\Variations\\win64_player_nondevelopment_mono\\MonoBleedingEdge\\etc\\mono\\mconfig\\config.xml" }}
+,{ "pid":12345, "tid":10, "ts":1754692008711937, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":10, "ts":1754692008725701, "dur":5207, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":10, "ts":1754692008730982, "dur":2920, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008735650, "dur":104, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008733984, "dur":1792, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008737472, "dur":69, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008735996, "dur":1554, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008737663, "dur":1640, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008739398, "dur":7514, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipeline.Universal.ShaderLibrary.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008746983, "dur":2821, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipelines.Universal.Runtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008749901, "dur":1625, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.RenderPipelines.Universal.Config.Runtime.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008751590, "dur":2663, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008754319, "dur":2965, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008757353, "dur":2685, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008763105, "dur":131, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008760104, "dur":3263, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008768893, "dur":56, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008763447, "dur":5533, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008769061, "dur":4050, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008773174, "dur":4656, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":10, "ts":1754692008777940, "dur":7628, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":10, "ts":1754692008785638, "dur":55, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008787656, "dur":339, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":10, "ts":1754692008785695, "dur":2352, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/level3" }}
+,{ "pid":12345, "tid":10, "ts":1754692008788452, "dur":13637, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":10, "ts":1754692008802142, "dur":115964, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754692008704668, "dur":4085, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754692008708755, "dur":1026, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754692008709781, "dur":2166, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754692008711950, "dur":62, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":11, "ts":1754692008718758, "dur":1651, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":11, "ts":1754692008720521, "dur":2079, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":11, "ts":1754692008722703, "dur":1263, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart.exe" }}
+,{ "pid":12345, "tid":11, "ts":1754692008724269, "dur":15757, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":11, "ts":1754692008740141, "dur":7933, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008748144, "dur":2345, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/Unity.2D.PixelPerfect.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008750549, "dur":2972, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008753583, "dur":2938, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008756594, "dur":2233, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008758892, "dur":3960, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008762925, "dur":75, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754692008766776, "dur":80, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754692008763011, "dur":3856, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008767142, "dur":946, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":11, "ts":1754692008768091, "dur":8617, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":11, "ts":1754692008776793, "dur":15253, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":11, "ts":1754692008792093, "dur":126030, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754692008703834, "dur":4842, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754692008708678, "dur":3245, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754692008758934, "dur":409, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/csharpactions/boot.config_tyr4.info" }}
+,{ "pid":12345, "tid":12, "ts":1754692008759356, "dur":359, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\PlayerDataCache\\Win64\\Data\\boot.config" }}
+,{ "pid":12345, "tid":12, "ts":1754692008760158, "dur":106, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\Player02bf8f20-inputdata.json" }}
+,{ "pid":12345, "tid":12, "ts":1754692008759354, "dur":1081, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":12, "ts":1754692008760853, "dur":71, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":12, "ts":1754692008761378, "dur":151413, "ph":"X", "name": "AddBootConfigGUID",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":12, "ts":1754692008917165, "dur":103, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\boot.config" }}
+,{ "pid":12345, "tid":12, "ts":1754692008917164, "dur":104, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles Build/Gonzalez_Finalbuild/DragonHeart_Data/boot.config" }}
+,{ "pid":12345, "tid":12, "ts":1754692008917282, "dur":788, "ph":"X", "name": "CopyFiles",  "args": { "detail":"Build/Gonzalez_Finalbuild/DragonHeart_Data/boot.config" }}
+,{ "pid":12345, "tid":0, "ts":1754692008923798, "dur":976, "ph":"X", "name": "ProfilerWriteOutput" }
+,

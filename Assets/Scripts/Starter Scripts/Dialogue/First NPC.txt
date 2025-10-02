@@ -1,0 +1,3 @@
+[NAME=Unknown][SPEAKERSPRITE=Unknown] Hello traveler. 
+[NAME=Alice][SPEAKERSPRITE=Alice] How did I get here?
+[NAME=Unknown][SPEAKERSPRITE=Unknown] The Elder has chosen you.

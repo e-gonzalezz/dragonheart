@@ -1,0 +1,5 @@
+[NAME=Elder][SPEAKERSPRITE=Elder] Thank you for coming this way. 
+[NAME=Alice][SPEAKERSPRITE=Alice] Who are you?
+[NAME=Elder][SPEAKERSPRITE=Elder] I'm the Elder. An army of monsters has invaded our land. I chose you to free us from their rule.
+[NAME=Alice][SPEAKERSPRITE=Alice] ...
+[NAME=Elder][SPEAKERSPRITE=Elder] One of the commanders lies ahead. I have healed you. Good luck.
